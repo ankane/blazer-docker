@@ -177,9 +177,9 @@ GEM
       os (>= 0.9, < 2.0)
       signet (>= 0.16, < 2.a)
     hashie (5.0.0)
-    hexspace (0.3.0)
+    hexspace (0.4.0)
       bigdecimal
-      thrift (>= 0.18)
+      thrift (>= 0.25)
     i18n (1.14.8)
       concurrent-ruby (~> 1.0)
     ignite-client (0.3.0)
@@ -328,7 +328,8 @@ GEM
       jwt (>= 1.5, < 4.0)
       multi_json (~> 1.10)
     thor (1.5.0)
-    thrift (0.21.0)
+    thrift (0.25.0)
+      logger
     timeout (0.6.1)
     trailblazer-option (0.1.2)
     trend (0.3.0)
@@ -433,7 +434,7 @@ CHECKSUMS
   google-logging-utils (0.2.0) sha256=675462b4ea5affa825a3442694ca2d75d0069455a1d0956127207498fca3df7b
   googleauth (1.16.2) sha256=15009502e2e38af71948cda918f230e27d327f6882a1e47967a5a4664930a638
   hashie (5.0.0) sha256=9d6c4e51f2a36d4616cbc8a322d619a162d8f42815a792596039fc95595603da
-  hexspace (0.3.0) sha256=23cf3f07700beec75340fbfb40c13b00ae0609f13451004319207a1e2385fb84
+  hexspace (0.4.0) sha256=db73543c1e174624c09b86f41f17905fd7d13663842d154ae2effb1cc53112a8
   i18n (1.14.8) sha256=285778639134865c5e0f6269e0b818256017e8cde89993fdfcbfb64d088824a5
   ignite-client (0.3.0) sha256=6d6ece0b6baf20ee1f27b71a0b1ff43e2806859f74b7a0a5ac1075cb53a48c06
   io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
@@ -493,7 +494,7 @@ CHECKSUMS
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   signet (0.21.0) sha256=d617e9fbf24928280d39dcfefba9a0372d1c38187ffffd0a9283957a10a8cd5b
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
-  thrift (0.21.0) sha256=62c92fc29eae93a53031741393f30f2f2a034c06aea3aac1ec561f58e5f0626b
+  thrift (0.25.0) sha256=fccbfe1ad208fc34d3d217b509564d4d8ba649dcb221cd1449a6f136dd79e676
   timeout (0.6.1) sha256=78f57368a7e7bbadec56971f78a3f5ecbcfb59b7fcbb0a3ed6ddc08a5094accb
   trailblazer-option (0.1.2) sha256=20e4f12ea4e1f718c8007e7944ca21a329eee4eed9e0fa5dde6e8ad8ac4344a3
   trend (0.3.0) sha256=9bf54823102115489d2131e21002bf1907b6d92f729688860a3c07c937e9dfea
